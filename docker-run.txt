@@ -1,0 +1,8 @@
+ docker run -p 8080:8080 -e DB_HOST='host.docker.internal' -e DB_PORT='5432' -e DB_NAME='ebdb' -e DB_USERNAME='ken' -e DB_PASSWORD='abcd1234' -d docker.io/library/nativespringdatajpamapstructquerydsl:0.0.1-SNAPSHOT
+
+
+
+
+ not native:
+ 477MB ram
+ start in 17 seconds
